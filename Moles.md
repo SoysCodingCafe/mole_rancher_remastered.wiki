@@ -1,13 +1,15 @@
 # Moles
 Moles react and combine with each other differently depending on type and condition.
-## Properties
-|**Mole**|**Radius**|**Mass**|***u'***|**Lifetime**|**Cost**|
+## Table of Properties
+|**Mole**|**Radius**|**Mass**|**Initial<br /> Velocity**|**Lifetime<br /> *(seconds)***|**Cost**|
 |:----|:----:|:----:|:----:|:----:|:----:|
-|Funda|48|10|1000.0|-|10|
-|Funda|48|10|1000.0|-|10|
-|Funda|48|10|1000.0|-|10|
-|Funda|48|10|1000.0|-|10|
-|Funda|48|10|1000.0|-|10|
+|Funda|48|10|1000|-|10|
+|Supla|64|20|2000|-|20|
+|Comba|80|30|1500|-|40|
+|Volla|16|40|2500|-|50|
+|Densa|32|10000|50|-|80|
+|Morta|56|1000|3000|0.8 - 1.0|2|
+|Inera|72|5|600|0.8 - 1.0|0|
 
 ## Funda
 ![Funda](https://imagerepo.carrd.co/assets/images/image02.gif?v=9c42bd6c)<br />
