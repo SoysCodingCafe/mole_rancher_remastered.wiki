@@ -1,4 +1,4 @@
-Moles react and combine with each other differently depending on type and condition.
+Moles react with each other differently depending on their type and condition.
 ## Table of Properties
 |**Mole**|**Radius**|**Mass**|**Initial<br /> Velocity**|**Lifetime<br /> *(seconds)***|**Cost**|
 |:----|:----:|:----:|:----:|:----:|:----:|
