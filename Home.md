@@ -4,8 +4,8 @@
 Mole Rancher Remastered is a game about combining molecules to generate power, made in the Bevy game engine. It is a reimagining of the original game which came 5th Overall in the Bevy Jam #2, where the theme was "Combine".
 
 ## Table of Contents
-* [Moles](/Moles)
-* [Characters](/Characters)
+* [Moles](https://github.com/SoysCodingCafe/mole_rancher_remastered/wiki/Moles)
+* [Characters](https://github.com/SoysCodingCafe/mole_rancher_remastered/wiki/Characters)
 * Lore
 * Walkthrough
 
