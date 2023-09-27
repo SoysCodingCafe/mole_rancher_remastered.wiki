@@ -1,4 +1,4 @@
-Moles react with each other differently depending on their type and condition. *Note: Formulae are combinations to create a mole that does not include the mole in question."
+Moles react with each other differently depending on their type and condition. *Note: Formulae are combinations to create a mole that does not include the mole in question.*
 ## Table of Properties
 |**Mole**|**Radius**|**Mass**|**Initial<br /> Velocity**|**Lifetime<br /> *(seconds)***|**Cost**|
 |:----|:----:|:----:|:----:|:----:|:----:|
