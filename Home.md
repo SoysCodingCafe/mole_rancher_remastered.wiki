@@ -6,7 +6,7 @@ Mole Rancher Remastered is a game about combining molecules to generate power, m
 ## Table of Contents
 * [Moles](https://github.com/SoysCodingCafe/mole_rancher_remastered/wiki/Moles)
 * [Characters](https://github.com/SoysCodingCafe/mole_rancher_remastered/wiki/Characters)
-* Lore
-* Walkthrough
+* [Lore](https://github.com/SoysCodingCafe/mole_rancher_remastered/wiki/Lore)
+* [Walkthrough](https://github.com/SoysCodingCafe/mole_rancher_remastered/wiki/Walkthrough)
 
 
