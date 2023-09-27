@@ -1,0 +1,1 @@
+This page contains step-by-step instructions on how to complete each stage of Mole Rancher Remastered edition.
