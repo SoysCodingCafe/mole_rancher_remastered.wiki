@@ -1,0 +1,1 @@
+This page will contain the lore of Mole Rancher Remastered edition as the story progresses.
