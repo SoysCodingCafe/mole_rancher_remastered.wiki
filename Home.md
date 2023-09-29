@@ -1,5 +1,5 @@
 # Mole Rancher Remastered Wiki
-![Mole Rancher Thumbnail](https://github.com/SoysCodingCafe/mole_rancher_remastered/blob/main/assets/sprites/ui/rectangle.png?raw=true)
+![Mole Rancher Thumbnail](https://imagerepo.carrd.co/assets/images/image01.png?v=e47870f8)
 
 Mole Rancher Remastered is a game about combining molecules to generate power, made in the Bevy game engine. It is a reimagining of the original game which came 5th Overall in the Bevy Jam #2, where the theme was "Combine".
 
