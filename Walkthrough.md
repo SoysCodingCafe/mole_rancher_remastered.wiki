@@ -2,6 +2,11 @@ This page contains step-by-step instructions on how to complete each stage of Mo
 ## Level 1
 ![Level 1](https://imagerepo.carrd.co/assets/images/image01.jpg?v=9adf0c56)
 > *"Welcome to the reactor view! Select a chamber with Left Click and press Spacebar to launch molecules. You can move the launcher left and right with A and D. Try hit the molecules in the center to cause a reaction!"*
+1. Click the continue button to start the level.</br>
+2. Select the reactor by using the Left Click.</br>
+3. Move the launcher from side to side with the keys 'A' and 'D'.</br>
+4. Position the launcher above each of the Moles already in the reactor and press 'W' or Spacebar.</br>
+5. Once all the Moles have been combined into [Comba](https://github.com/SoysCodingCafe/mole_rancher_remastered/wiki/Moles#Comba) the level ends.
 
 ## Level 2
 ![Level 2]()
