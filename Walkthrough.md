@@ -5,8 +5,9 @@ This page contains step-by-step instructions on how to complete each stage of Mo
 1. Click the continue button to start the level.</br>
 2. Select the reactor by using the Left Click.</br>
 3. Move the launcher from side to side with the keys 'A' and 'D'.</br>
-4. Position the launcher above each of the Moles already in the reactor and press 'W' or Spacebar.</br>
-5. Once all the Moles have been combined into [Comba](https://github.com/SoysCodingCafe/mole_rancher_remastered/wiki/Moles#Comba) the level ends.
+4. Position the launcher above each of the [Supla](https://github.com/SoysCodingCafe/mole_rancher_remastered/wiki/Moles#Supla)already in the reactor and press 'W' or Spacebar.</br>
+5. [Funda](https://github.com/SoysCodingCafe/mole_rancher_remastered/wiki/Moles#Funda) will be ejected from the launcher.
+6. Once all the Moles have been combined into [Comba](https://github.com/SoysCodingCafe/mole_rancher_remastered/wiki/Moles#Comba) the level ends.
 
 ## Level 2
 ![Level 2]()
